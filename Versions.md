@@ -1,0 +1,12 @@
+* 0.1.1
+    * Changed group-id and default module address
+* 0.1.0
+    * Added `raw` batch support 
+* 0.0.3
+    * Added support for basic `map`s
+    * Added support for `date` type
+* 0.0.2
+    * Added support to configure a port
+    * Added embedded Cassandra-Unit test support
+* 0.0.1
+    * Basic `raw` statement support
