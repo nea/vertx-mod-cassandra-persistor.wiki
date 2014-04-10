@@ -1,3 +1,5 @@
+* 0.2.0
+    * Added support for PreparedStatements
 * 0.1.1
     * Changed group-id and default module address
 * 0.1.0
