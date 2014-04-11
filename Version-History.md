@@ -1,3 +1,5 @@
+* 0.2.1
+    * Changed return format for prepared
 * 0.2.0
     * Added support for PreparedStatements
 * 0.1.1
