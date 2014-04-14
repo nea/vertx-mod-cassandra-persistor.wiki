@@ -1,5 +1,7 @@
+* 0.3.0
+    * Added additional configuration options (e.g. compression)
 * 0.2.1
-    * Changed return format for prepared
+    * Changed return format of `prepared`
 * 0.2.0
     * Added support for PreparedStatements
 * 0.1.1
