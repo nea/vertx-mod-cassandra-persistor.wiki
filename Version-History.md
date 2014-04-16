@@ -1,3 +1,5 @@
+* 0.3.1
+    * Fixed CQL3 Blob data ByteBuffer handling
 * 0.3.0
     * Added additional configuration options (e.g. compression)
 * 0.2.1
