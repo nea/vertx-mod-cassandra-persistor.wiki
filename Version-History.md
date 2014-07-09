@@ -1,3 +1,5 @@
+* 0.3.2
+    * Fixed/Added string date handling for prepared statements
 * 0.3.1
     * Fixed CQL3 Blob data ByteBuffer handling
 * 0.3.0
