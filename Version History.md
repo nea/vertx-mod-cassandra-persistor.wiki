@@ -1,3 +1,7 @@
+* 0.4.0
+    * Added batched actions handler, processing an array of actions
+* 0.3.6
+    * Added additional age handling on cached statements for optimized overflow replacement
 * 0.3.5
     * Added prepared statement configuration, changed caching and handling
 * 0.3.4
