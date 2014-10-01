@@ -1,3 +1,5 @@
+* 0.4.1
+    * Disabled multi-threaded flag from mod.json
 * 0.4.0
     * Added batched actions handler, processing an array of actions
 * 0.3.6
