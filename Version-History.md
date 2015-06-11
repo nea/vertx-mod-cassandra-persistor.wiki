@@ -1,3 +1,6 @@
+* 0.5.0
+    * Fixed credentials and keyspace configuration usage (thanks to [mismatch](https://github.com/mismatch))
+    * Updated DataStax Driver to 2.1.6 and Vertx to 2.1.5
 * 0.4.1
     * Disabled multi-threaded flag from mod.json
 * 0.4.0
